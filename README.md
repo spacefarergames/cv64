@@ -13,6 +13,9 @@
 
 ## About
 
+
+This repo was used as the base for static recomp of CV64 by Spacefarer. See our https://github.com/spacefarergames/CV64-Recomp for the full native PC port of Castlevania 64.
+
 This repository contains a work-in-progress decompilation project
 for Castlevania (Nintendo 64).
 
